@@ -174,7 +174,7 @@ Option D is correct because the FailedInvocations metric increasing indicates th
 
 - **Full online study guide & flashcards:** [SOA-C03 Study Guide on PassIT](https://passitstudy.com/en/guides/aws_soa_c03/)
 - **5 more explained exam questions:** [SOA-C03 Free Exam Questions](https://passitstudy.com/en/certifications/aws_soa_c03/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free SOA-C03 mock exam](https://passitstudy.com/en/demo/aws_soa_c03/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free SOA-C03 practice exam](https://passitstudy.com/en/exam/aws_soa_c03/)
 - **Complete bank (345 explained questions, 120 flashcards, 48 cheat-sheet cards, 5 guide chapters, €2.99 one-time, no subscription):** [SOA-C03 Certification Pack](https://passitstudy.com/en/certifications/aws_soa_c03/)
 
 ## Disclaimer
